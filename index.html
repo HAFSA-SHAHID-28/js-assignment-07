@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment-07 Attractive UI</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #b8cded, #e6cdf7);
+      padding: 50px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 60px;
+      color: rgb(32, 2, 63);
+    }
+
+    .cards-div {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .card {
+      width: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+      color: #fff;
+      position: relative;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+      background: linear-gradient(135deg, #09a9c1, #764ba2);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: rgba(255,255,255,0.05);
+      transform: rotate(45deg);
+      transition: all 0.5s ease;
+    }
+
+    .card:hover::before {
+      top: -70%;
+      left: -70%;
+    }
+
+    .card:hover {
+      transform: translateY(-15px) scale(1.05);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-body {
+      padding: 25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .card-subtitle {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      color: rgba(227, 227, 227, 0.8);
+    }
+
+    .card-link {
+      display: inline-block;
+      margin: 5px 0;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .card-link:hover {
+      background: #fff;
+      color: #764ba2;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Projects</h1>
+
+  <div class="container-xxl">
+    <div class="cards-div">
+
+      <!-- Quiz Application Card -->
+      <div class="card">
+        <div class="card-body justify-content-start align-items-start">
+          <h4 class="card-title">Quiz Application</h4>
+          <h5 class="card-subtitle">Neuron Spark</h5>
+          <a href="https://neuron-spark.netlify.app/" class="card-link" target="_blank">Netlify Deploy</a>
+          <a href="https://github.com/HAFSA-SHAHID-28/quiz-application.git" class="card-link" target="_blank">Github Repo</a>
+          <a href="https://www.linkedin.com/posts/hafsa-shahid-b43339339_smit-saylani-javascript-activity-7379841665609461760-3fxd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTx6iMBubfenGLjfR16LO2iuLtcLn3y1eE" class="card-link" target="_blank">LinkedIn Post</a>
+        </div>
+      </div>
+
+      <!-- Todo Application Card -->
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Todo Application</h4>
+          <h5 class="card-subtitle">Task Nova</h5>
+          <a href="https://task-nova-js.netlify.app/" class="card-link" target="_blank">Netlify Deploy</a>
+          <a href="https://github.com/HAFSA-SHAHID-28/todo-application.git" class="card-link" target="_blank">Github Repo</a>
+          <a href="https://www.linkedin.com/posts/hafsa-shahid-b43339339_javascript-webdevelopment-frontend-activity-7381260116605575168-jLR2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTx6iMBubfenGLjfR16LO2iuLtcLn3y1eE" class="card-link" target="_blank">LinkedIn Post</a>
+        </div>
+      </div>
+
+      <!-- Guess Game Card -->
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Guess Game</h4>
+          <h5 class="card-subtitle">Aqua Guess</h5>
+          <a href="https://aqua-guess.netlify.app/" class="card-link" target="_blank">Netlify Deploy</a>
+          <a href="https://github.com/HAFSA-SHAHID-28/aqua-guess.git" class="card-link" target="_blank">Github Repo</a>
+          <a href="https://www.linkedin.com/posts/hafsa-shahid-b43339339_smit-saylani-frontenddevelopment-activity-7378027131869642752-B3kk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTx6iMBubfenGLjfR16LO2iuLtcLn3y1eE" class="card-link" target="_blank">LinkedIn Post</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
